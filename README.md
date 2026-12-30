@@ -2,7 +2,7 @@
 
 Product lead who builds. I take products from the first customer conversation to shipped software, with over a decade as an engineer behind it.
 
-**Building now**
+**Products I've built**
 
 - **[Enlace](https://www.ryanmoreau.ca/work/enlace?utm_source=github&utm_medium=profile&utm_content=readme)**: an AI scheduling assistant for teams that run on WhatsApp. Live with a healthcare group in closed beta. The AI drafts every change, and a person confirms it.
 - **[Flow Check](https://www.ryanmoreau.ca/work/flow-check?utm_source=github&utm_medium=profile&utm_content=readme)**: inspection records you can prove were never changed, anchored to Bitcoin, and that you can ask an AI about.
